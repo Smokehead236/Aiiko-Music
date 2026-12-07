@@ -1,3 +1,5 @@
+I forked this project to translate it into French. I created the French translation file (`fr.json`) from the Spanish one, with help from Grok. The author merged it into the original project ([pull request #14](https://github.com/HirayamaAiiko/Aiiko-Music/pull/14)).
+
 <p align="center">
   <img src="images/now_playing.png" alt="Aiiko Music - Now Playing" width="100%">
 </p>
